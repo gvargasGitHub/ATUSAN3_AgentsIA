@@ -882,7 +882,7 @@ Ejemplo:
 
 ```php
 Route::get(
-    '/customers',
+    'customers',
     CustomerModule::class
 );
 ```
@@ -897,7 +897,7 @@ También puede especificarse:
 
 ```php
 Route::get(
-    '/customers',
+    'customers',
     CustomerModule::class,
     'list'
 );
@@ -911,7 +911,7 @@ Ejemplo:
 
 ```php
 Route::post(
-    '/customers',
+    'customers',
     CustomerService::class,
     'save'
 );
@@ -933,7 +933,7 @@ Ejemplo:
 
 ```php
 Route::nested(
-    '/customers/detail',
+    'customers/detail',
     CustomerDetail::class
 );
 ```
@@ -956,19 +956,19 @@ Ejemplos:
 
 ```php
 Route::put(
-    '/customers/{id}',
+    'customers/{id}',
     CustomerService::class,
     'replace'
 );
 
 Route::patch(
-    '/customers/{id}',
+    'customers/{id}',
     CustomerService::class,
     'update'
 );
 
 Route::delete(
-    '/customers/{id}',
+    'customers/{id}',
     CustomerService::class,
     'delete'
 );
@@ -984,7 +984,7 @@ ATUSAN soporta parámetros mediante llaves:
 
 ```php
 Route::get(
-    '/customers/{id}',
+    'customers/{id}',
     CustomerModule::class,
     'detail'
 );
@@ -1016,17 +1016,17 @@ ATUSAN permite agrupar rutas condicionadas por una variable de sesión:
 Route::middleware('auth', function () {
 
     Route::get(
-        '/customers',
+        'customers',
         CustomerModule::class
     );
 
     Route::post(
-        '/customers/save',
+        'customers/save',
         CustomerService::class,
         'save'
     );
 
-}, '/login');
+}, 'login');
 ```
 
 El primer argumento corresponde a la clave de sesión utilizada como filtro.
@@ -2265,13 +2265,9 @@ Si `STACK.md` indica una tecnología concreta, utilízala mientras sea compatibl
 ---
 
 # 75. .atusan/atusan.json
-
-Retirado de ATUSAN.
-
 ---
 
 # 76. Sincronización de aplicaciones
-
 ---
 
 # 77. Regla de decisión

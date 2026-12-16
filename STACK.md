@@ -5,12 +5,9 @@ Este archivo define las decisiones tecnológicas específicas de este proyecto.
 Debe utilizarse junto con:
 
 * `AGENTS.md`
-* `.atusan/atusan.json`
 * `composer.json`
 
 `AGENTS.md` define cómo trabajar con ATUSAN 3.
-
-`.atusan/atusan.json` describe estructuralmente el proyecto.
 
 `STACK.md` define el stack tecnológico elegido para esta aplicación.
 
@@ -74,13 +71,13 @@ El frontend base utiliza:
 Framework frontend:
 
 ```text
-Ninguno
+ATUSAN 3
 ```
 
 Herramienta de build:
 
 ```text
-Ninguna
+ATUSAN 3
 ```
 
 No agregar automáticamente React, Vue, Angular, Svelte u otro framework.
@@ -153,7 +150,7 @@ para procesar la petición y generar la respuesta.
 Tipo de API:
 
 ```text
-Por definir
+REST
 ```
 
 Opciones posibles:
@@ -214,7 +211,7 @@ No crear formatos de respuesta alternativos sin necesidad.
 Motor:
 
 ```text
-Por definir
+MySQL
 ```
 
 Opciones habituales:
@@ -263,7 +260,6 @@ No almacenar credenciales en:
 
 * PHP
 * JavaScript
-* `.atusan/atusan.json`
 * `STACK.md`
 * repositorio Git
 
@@ -274,7 +270,7 @@ No almacenar credenciales en:
 Mecanismo:
 
 ```text
-Por definir
+Bearer Token
 ```
 
 Opciones soportadas por ATUSAN:
@@ -508,7 +504,7 @@ No registrar información sensible.
 Entorno de desarrollo:
 
 ```text
-Por definir
+Apache
 ```
 
 Opciones habituales:
@@ -521,7 +517,7 @@ NGINX
 Entorno de producción:
 
 ```text
-Por definir
+Apache
 ```
 
 La configuración del servidor debe respetar el entry point:
@@ -586,7 +582,6 @@ Antes de generar o modificar código, revisar:
 ```text
 AGENTS.md
 STACK.md
-.atusan/atusan.json
 composer.json
 Route.php
 ```
@@ -673,17 +668,17 @@ Cualquier tecnología adicional debe definirse explícitamente en este archivo.
 | PHP                  | 8.2+                      |
 | Arquitectura         | MVC modular               |
 | Frontend             | HTML + CSS + JavaScript   |
-| Framework frontend   | Ninguno                   |
+| Framework frontend   | ATUSAN 3                  |
 | Build frontend       | Ninguno                   |
-| Base de datos        | Por definir               |
+| Base de datos        | MysQL                     |
 | ORM                  | No                        |
-| API                  | Por definir               |
-| Autenticación        | Por definir               |
+| API                  | REST                      |
+| Autenticación        | sesión                    |
 | Autorización         | Por definir               |
 | Sesiones             | ATUSAN Session            |
 | CSRF                 | ATUSAN SecurityMiddleware |
-| Servidor desarrollo  | Por definir               |
-| Servidor producción  | Por definir               |
+| Servidor desarrollo  | Apache                    |
+| Servidor producción  | Apache                    |
 | Control de versiones | Git                       |
 | Agente IA            | OpenCode                  |
 
